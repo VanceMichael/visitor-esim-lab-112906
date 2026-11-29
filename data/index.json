@@ -1,0 +1,49 @@
+{
+  "people": {
+    "description": "付款与代办授权分别登记，空 agent 表示仅自己可办",
+    "fields": {
+      "id": null,
+      "payer": null,
+      "member": null,
+      "agent": null,
+      "group": null
+    }
+  },
+  "plans": {
+    "description": "运营方发行的计划，capacity 单位 MB",
+    "fields": {
+      "id": null,
+      "issuer": null,
+      "product": null,
+      "regions": null,
+      "deviceTypes": null,
+      "capacity": null,
+      "portable": null
+    }
+  },
+  "switches": {
+    "description": "运营商切换状态，order 与 generation 分别为业务单号和终端使用周期",
+    "fields": {
+      "id": null,
+      "member": "people",
+      "plan": "plans",
+      "order": null,
+      "generation": null,
+      "at": null,
+      "state": null,
+      "prior": null,
+      "priorEndsAt": null
+    }
+  },
+  "usage": {
+    "description": "计费用量与实际终端代次，reportedAt 允许乱序",
+    "fields": {
+      "id": null,
+      "member": "people",
+      "generation": null,
+      "amount": null,
+      "usedAt": null,
+      "reportedAt": null
+    }
+  }
+}

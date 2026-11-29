@@ -1,0 +1,35 @@
+[
+  {
+    "id": "switch-a",
+    "member": "p-a",
+    "plan": "pack-a",
+    "order": "S-66",
+    "generation": "gen-1",
+    "at": "10:10",
+    "state": "active",
+    "prior": null,
+    "priorEndsAt": null
+  },
+  {
+    "id": "switch-b",
+    "member": "p-a",
+    "plan": "pack-a",
+    "order": "S-67",
+    "generation": "gen-2",
+    "at": "11:10",
+    "state": "prepared",
+    "prior": "gen-1",
+    "priorEndsAt": null
+  },
+  {
+    "id": "switch-c",
+    "member": "p-a",
+    "plan": "pack-a",
+    "order": "S-67",
+    "generation": "gen-2",
+    "at": "11:13",
+    "state": "confirmed",
+    "prior": "gen-1",
+    "priorEndsAt": "11:13"
+  }
+]

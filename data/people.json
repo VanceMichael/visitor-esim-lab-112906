@@ -1,0 +1,16 @@
+[
+  {
+    "id": "p-a",
+    "payer": "visitor-a",
+    "member": "visitor-a",
+    "agent": "desk-east",
+    "group": "party-8"
+  },
+  {
+    "id": "p-b",
+    "payer": "visitor-a",
+    "member": "visitor-b",
+    "agent": "",
+    "group": "party-8"
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "id": "use-1",
+    "member": "p-a",
+    "generation": "gen-1",
+    "amount": 1200,
+    "usedAt": "10:15",
+    "reportedAt": "10:17"
+  },
+  {
+    "id": "use-2",
+    "member": "p-a",
+    "generation": "gen-1",
+    "amount": 300,
+    "usedAt": "11:12",
+    "reportedAt": "11:20"
+  },
+  {
+    "id": "use-3",
+    "member": "p-a",
+    "generation": "gen-2",
+    "amount": 500,
+    "usedAt": "11:15",
+    "reportedAt": "11:16"
+  },
+  {
+    "id": "use-4",
+    "member": "p-b",
+    "generation": "gen-1",
+    "amount": 110,
+    "usedAt": "11:17",
+    "reportedAt": "11:21"
+  }
+]

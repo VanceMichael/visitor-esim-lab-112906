@@ -1,0 +1,43 @@
+[
+  {
+    "id": "pack-a",
+    "issuer": "op-r",
+    "product": "R-DAY",
+    "regions": [
+      "port",
+      "city"
+    ],
+    "deviceTypes": [
+      "sim",
+      "esim"
+    ],
+    "capacity": 3072,
+    "portable": true
+  },
+  {
+    "id": "pack-b",
+    "issuer": "op-r",
+    "product": "R-FIX",
+    "regions": [
+      "port"
+    ],
+    "deviceTypes": [
+      "sim"
+    ],
+    "capacity": 1536,
+    "portable": false
+  },
+  {
+    "id": "pack-c",
+    "issuer": "op-t",
+    "product": "T-DAY",
+    "regions": [
+      "port"
+    ],
+    "deviceTypes": [
+      "esim"
+    ],
+    "capacity": 2048,
+    "portable": false
+  }
+]
