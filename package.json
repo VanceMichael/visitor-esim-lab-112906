@@ -7,7 +7,8 @@
     "node": "22.x"
   },
   "scripts": {
-    "start": "node tools/records.mjs",
+    "start": "node tools/service.mjs",
+    "records": "node tools/records.mjs",
     "test": "node --test"
   }
 }
